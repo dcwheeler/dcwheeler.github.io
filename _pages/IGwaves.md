@@ -5,18 +5,20 @@ title: "Infragravity Waves in Shallow Estuaries"
 feature_row_1:
   - image_path: tbd
     title: "Wave Boundary Layer Turbulence"
-    excerpt: "The primary mechanism through which waves impact estuaries is through increased bottom stress and turbulent mixing. Bottom stress determines when sediment is picked off the ocean floor and sets the conditions for turbulence generation. Turbulent mixing smooths out density gradients in an estuary and spreads out oxygen and nutrients. This mixing can can alter pollution residence times and prevent the creation of hypoxic bottom conditions. In this project, I used observations of turbulent dissipation (the rate at which turbulent energy is dissipated into heat) to develop a boundary layer theory that connects previous theories for mean currents and high frequency SS waves and allows us to predict turbulence conditions under IG waves."
+    excerpt: "The primary mechanism through which waves impact estuaries is through increased bottom stress and turbulent mixing. Bottom stress determines when sediment is picked off the ocean floor and sets the conditions for turbulence generation. Turbulent mixing smooths out density gradients in an estuary and spreads out oxygen and nutrients. This mixing can alter pollution residence times and prevent the creation of hypoxic bottom conditions. In this project, I used observations of turbulent dissipation (the rate at which turbulent energy is dissipated into heat) to develop a boundary layer theory that connects previous theories for mean currents and high frequency SS waves and allows us to predict turbulence conditions under IG waves."
     url: "/WaveBoundaryLayer"
     btn_label: "Learn More"
     btn_class: "btn--primary"
 feature_row_2:
   - image_path: tbd
     title: "Measuring Turbulent Dissipation"
-    excerpt: "After leading a field deployment focused on measuring the impacts of infragravity waves in shallow estuaries, I found that existing methods for processing Accoustic Doppler Velocimeter (ADV) data failed in the presence of unsteady IG wave forcing. Therefore, I developed new algorithms for processing Accoustic Doppler Velocimeter (ADV) data to measure turbulent dissipation in unsteady currents."
+    excerpt: "After leading a field deployment focused on measuring the impacts of infragravity waves in shallow estuaries, I found that existing methods for processing Acoustic Doppler Velocimeter (ADV) data failed in the presence of unsteady IG wave forcing. Therefore, I developed new algorithms for processing Acoustic Doppler Velocimeter (ADV) data to measure turbulent dissipation in unsteady currents."
     url: "/DissipationMeasurement"
     btn_label: "Learn More"
     btn_class: "btn--primary"
 ---
+
+<div style="padding-top:2em;" markdown="1">
 
 ## Infragravity Waves
 
@@ -30,11 +32,12 @@ Estuaries are semi-enclosed bodies of water on coastlines. These are typically f
 
 Infragravity (IG) waves play an important role in bar-built estuaries for 2 primary reasons. 
 
-1. The closure conditions for these estuaries depends strongly on how much sediment is transported into the ocean inlet by waves. Because of their long wavelengths, IG waves tend to transport more sediment for their size than SS waves. Therefore, while the specifics of sediment transport under IG waves is still an active area of study, we know they play an important role in determining when bar-built estuaries close. Estuary closure is important to understand, because when a bar-built estuary closes from the ocean, it starts to freshen, stratify, and become hypoxic. In southern California, this has lead to mosquito outbreaks and large fish die-off events.
+1. The closure conditions for these estuaries depend strongly on how much sediment is transported into the ocean inlet by waves. Because of their long wavelengths, IG waves tend to transport more sediment for their size than SS waves. Therefore, while the specifics of sediment transport under IG waves is still an active area of study, we know they play an important role in determining when bar-built estuaries close. Estuary closure is important to understand, because when a bar-built estuary closes from the ocean, it starts to freshen, stratify, and become hypoxic. In southern California, this has led to mosquito outbreaks and large fish die-off events.
 
-2. The shallow nature of bar-built estuary inlets creates a frequency filtering effect. Higher frequency waves, like SS waves, tend to break in shallow water, rapidly losing their energy to turbulence. Lowever frequency waves, like IG waves, tend to be less steep, and therefore do not break in shallow water in the same way. Shallow water also tends to increase the non-linear interactions that transfer energy from SS waves to IG waves. Therefore, the wave energy inside the estuary is dominated by IG waves, with almost no contribution from SS waves. This means that any sediment transport past the ocean inlet and any wave induced mixing further up the estuary are due to IG waves.
+2. The shallow nature of bar-built estuary inlets creates a frequency filtering effect. Higher frequency waves, like SS waves, tend to break in shallow water, rapidly losing their energy to turbulence. Lower frequency waves, like IG waves, tend to be less steep, and therefore do not break in shallow water in the same way. Shallow water also tends to increase the non-linear interactions that transfer energy from SS waves to IG waves. Therefore, the wave energy inside the estuary is dominated by IG waves, with almost no contribution from SS waves. This means that any sediment transport past the ocean inlet and any wave induced mixing further up the estuary are due to IG waves.
 
 ## My Projects
+<div>
 
 {% include feature_row id="feature_row_1" type="left" %}
 {% include feature_row id="feature_row_2" type="right" %}

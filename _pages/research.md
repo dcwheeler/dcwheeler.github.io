@@ -26,7 +26,11 @@ feature_row_3:
     # btn_class: "btn--primary"
 ---
 
+<div style="padding-top:2em;" markdown="1">
+
 I have worked on several projects in a range of environments. Below are broad topic areas I have focused on with linked to more detailed descriptions of specific projects within those topics.
+
+<div>
 
 {% include feature_row id="feature_row_top" type="center" %}
 {% include feature_row id="feature_row_1" type="left" %}
